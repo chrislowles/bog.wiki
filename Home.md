@@ -1,0 +1,1 @@
+Welcome to the bog wiki, here you'll find pages that deal with common initial setup stages after installing bog.
