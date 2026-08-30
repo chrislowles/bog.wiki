@@ -1,4 +1,4 @@
-Below are various common scenarios that relate to storage.
+Below are various and common scenarios that relate to storage.
 
 ## Scenario #1: Adding a secondary drive for Steam
 The list below involves the full process (w/ the maintainers preferences) so if you think you've already done the things up to a certain point skip that item, if not the below should cover everything.
