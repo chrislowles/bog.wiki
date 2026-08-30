@@ -1,9 +1,9 @@
 Below are various common scenarios that relate to flatpak, the distribution-agnostic app format.
 
-# Filesystem Access
+## Filesystem Access
 Apps using the flatpak format are sandboxed by default - most only see their own data directory plus a few standard folders like the Downloads, Videos or Music folder. That's usually enough until an app needs to read something outside that sandbox, like opening a photo from a secondary drive in Firefox installed from Flathub.
 
-## Granting access with Flatseal
+### Granting access with Flatseal
 Flatseal is installed by default (`com.github.tchx84.Flatseal`).
 1. Open Flatseal, pick the app (e.g. Firefox).
 2. Under **Filesystem**, either:
