@@ -1,6 +1,6 @@
 Below are various common scenarios that relate to storage.
 
-### Scenario #1: Adding a secondary drive for Steam
+## Scenario #1: Adding a secondary drive for Steam
 The list below involves the full process (w/ the maintainers preferences) so if you think you've already done the things up to a certain point skip that item, if not the below should cover everything.
 1. Open **Disks**, select the drive you wish to use for installing games on
 2. Click on the 3-dot button next to the three-button navigation buttons (minimize, maximize, close) that reads "Drive Options" in the tooltip
@@ -19,7 +19,7 @@ The list below involves the full process (w/ the maintainers preferences) so if 
 9. Open Steam > **Settings > Storage** > add the new volume/drive as a Steam Library Folder.
 10. New installs can now target that library from the install dialog, or move existing games to it from **Properties > Local Files > Move Install Folder**.
 
-### Checking a drive actually mounted (during current session)
+## Checking a drive actually mounted (during current session)
 ```bash
 lsblk -f
 findmnt /var/mnt/games
