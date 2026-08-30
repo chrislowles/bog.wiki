@@ -1,1 +1,1 @@
-Welcome to the bog wiki, here you'll find pages that deal with common initial setup stages after installing bog.
+Here you will find a basic reference for things that come up while running bog - the stuff that's easy to forget between installs, or that only comes up once every year or two.
