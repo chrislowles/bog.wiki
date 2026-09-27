@@ -5,7 +5,7 @@ Distrobox lets you run a full Linux distribution inside a container that integra
 **Step 1 - Create the container:**
 
 ```bash
-distrobox create --pull -Y -n debian -i docker.io/library/debian:unstable
+distrobox create --pull -Y -n debian -i debian:unstable
 ```
 
 | Flag | Meaning |
@@ -29,11 +29,11 @@ sudo apt install ./<.deb-file-name>.deb
 | `cd <where-file-is>` | Navigate into the directory where the .deb file is |
 | `sudo apt install ./<.deb-file-name>.deb` | Install the package with apt. |
 
-Once the file is installed, you can then export the application to the host desktop with Distroshelf, available in the main menu.
+Once the file is installed, you can then export the application to the host desktop with Distroshelf, available in the GNOME Menu.
 
 ---
 
-## Example #2: Arch Linux with yay (AUR helper)
+## Example #2: Arch Linux with `yay` (AUR helper)
 
 **Step 1 - Create the container:**
 
