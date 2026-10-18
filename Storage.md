@@ -19,7 +19,7 @@ The list below involves the full process (w/ the maintainers preferences) so if 
 9. Open Steam > **Settings > Storage** > add the new volume/drive as a Steam Library Folder.
 10. New installs can now target that library from the install dialog, or move existing games to it from **Properties > Local Files > Move Install Folder**.
 
-## Checking a drive actually mounted (during current session)
+## Verifying that a drive actually mounted (during current session)
 ```bash
 lsblk -f
 findmnt /var/mnt/games
