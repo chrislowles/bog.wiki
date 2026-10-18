@@ -1,4 +1,4 @@
-Below are various common scenarios that relate to flatpak, the distribution-agnostic app format.
+Below are various common scenarios that relate to flatpak, the distribution-agnostic app format used to install software in bog.
 
 ## Filesystem Access
 Apps using the flatpak format are sandboxed by default - most only see their own data directory plus a few standard folders like the Downloads, Videos or Music folder. That's usually enough until an app needs to read something outside that sandbox, like opening a photo from a secondary drive in Firefox installed from Flathub.
