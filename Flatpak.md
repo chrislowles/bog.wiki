@@ -20,22 +20,17 @@ Beyond Flathub, there are other remotes hosted for various purposes such as ones
 
 If you want to install software from some of the above mentioned remotes, copy the corresponding commands below.
 
-"yellow keycard flatpaks"
+["yellow keycard flatpaks"](https://flatpak.yellowkeycard.net/)
 ```bash
 flatpak remote-add --user ykc https://flatpak.yellowkeycard.net/ykc.flatpakrepo
 ```
 
-GeForce NOW Official Flatpak Remote
+[GeForce NOW Official Flatpak Remote](https://www.nvidia.com/en-us/geforce-now/download/)
 ```bash
 flatpak remote-add --user gfn https://international.download.nvidia.com/GFNLinux/flatpak/geforcenow.flatpakrepo
 ```
 
-FlatPark (System App Installations)
+[FlatPark](https://flatpark.org/)
 ```bash
-flatpak remote-add --system flatpark https://dl.flatpark.org/flatpark.flatpakrepo
-```
-
-FlatPark (Individual User App Installations)
-```bash
-flatpak remote-add --user flatpark https://dl.flatpark.org/flatpark.flatpakrepo
+flatpak remote-add flatpark https://dl.flatpark.org/flatpark.flatpakrepo
 ```
