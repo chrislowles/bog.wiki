@@ -18,7 +18,12 @@ Beyond Flathub, there are other remotes hosted for various purposes such as ones
 * All-out alternative hubs to Flathub like FlatPark
 * For software mainly intended to be used in their operating system such as Fedora Linux's filtered version of Flathub or bog's very own **bog-flatpak**
 
-If you want to install software from some of the above mentioned remotes, copy the corresponding commands below.
+If you want to install software from some of the above mentioned remotes, copy the corresponding commands below and run them in the terminal.
+
+[FlatPark](https://flatpark.org/)
+```bash
+flatpak remote-add flatpark https://dl.flatpark.org/flatpark.flatpakrepo
+```
 
 ["yellow keycard flatpaks"](https://flatpak.yellowkeycard.net/)
 ```bash
@@ -28,9 +33,4 @@ flatpak remote-add --user ykc https://flatpak.yellowkeycard.net/ykc.flatpakrepo
 [GeForce NOW Official Flatpak Remote](https://www.nvidia.com/en-us/geforce-now/download/)
 ```bash
 flatpak remote-add --user gfn https://international.download.nvidia.com/GFNLinux/flatpak/geforcenow.flatpakrepo
-```
-
-[FlatPark](https://flatpark.org/)
-```bash
-flatpak remote-add flatpark https://dl.flatpark.org/flatpark.flatpakrepo
 ```
