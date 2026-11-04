@@ -1,1 +1,1 @@
-Here you will find a basic reference for things that come up while running bog - the stuff that's easy to forget between installs, or that only comes up once every year or two.
+Here you will find a basic reference for things that come up while running bog.
