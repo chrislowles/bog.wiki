@@ -5,11 +5,11 @@ The list below involves the full process (w/ the maintainers preferences) so if 
 1. Open **Disks**, select the drive you wish to use for installing games on
 2. Click on the 3-dot button next to the three-button navigation buttons (minimize, maximize, close) that reads "Drive Options" in the tooltip
 3. A window will have come up that has two options for formatting your disk, the default "Quick" erase option titled "Don't overwrite existing data (Quick)" and the "Partitioning" option titled "Compatible with modern systems and hard disks > 2TB (GPT)" are standard and should only be changed when using legacy hardware like older hard-drives, select "Format" below.
-4. Still in Disks, click the gear icon on the new partition > **Edit Mount Options**, and:
+4. Still in **Disks**, click the gear icon on the new partition > **Edit Mount Options**, and:
    * Disable "User Session Defaults".
    * Enable "Mount at system startup" if it hasn't been already, this mounts the volume/drive to your system at boot.
    * Enable "Show in user interface" if it hasn't been already, this lets you see your volume/drive in the file manager
-   * Make sure "Require additional authorization to mount" is disabled to avoid storage issues with Steam.
+   * Make sure "Require additional authorization to mount" is disabled to avoid mounting issues with Steam.
    * For peace of mind, if the fields "Display Name", "Icon Name" and "Symbolic Icon Name" contain any value, re-enable the previous option and empty it, re-enable and proceed.
    * Ensure the value set above "Mount Point" equals `nosuid,nodev,nofail,x-gvfs-show`, this may already be set by interacting with the previous items touched upon here.
 5. Set a mount point, e.g. `/mnt/NVME1`.
